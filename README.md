@@ -1,4 +1,4 @@
-# STM32 心电采集系统（硬件 + 固件 + 上位机 + 安卓 App）
+# 🫀 STM32 心电采集系统（硬件 + 固件 + 上位机 + 安卓 App）
 
 **STM32 ECG Acquisition System (2015 Guangdong EDC Archive)**
 
