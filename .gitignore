@@ -24,3 +24,13 @@ ipch/
 *.lnp
 *.lst
 *.map
+
+JLinkLog.txt
+*.uvgui.*
+*.uvgui_*
+*.suo
+*.vcxproj.user
+*.plg
+*.dep
+*.bak
+*~RF*.TMP
