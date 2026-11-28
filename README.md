@@ -76,7 +76,7 @@ stm32-ecg-monitor/
 1. **固件**：Keil 打开 `firmware/mcu/USER/STM32-DEMO.uvproj`，选择 STM32F103，编译烧录。
 2. **上位机**：VC++ 6.0 或 VS2010 打开 `pc-host/HServ.dsp`，需安装 TeeChart 控件。
 3. **安卓**：Eclipse + ADT 导入 `android/ECG`。
-4. **硬件**：Altium Designer 打开 `hardware/ECG.PrjPCB` 等工程。
+4. **硬件**：Altium Designer 打开 `hardware/PCB_ECG.PrjPCB` 等工程。
 
 ## 免责声明
 
