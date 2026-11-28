@@ -1,0 +1,32 @@
+
+T2264 000:064 SEGGER J-Link V4.58a Log File (0000ms, 0064ms total)
+T2264 000:064 DLL Compiled: Dec  5 2012 18:38:08 (0000ms, 0064ms total)
+T2264 000:064 Logging started @ 2014-09-02 21:24 (0000ms, 0064ms total)
+T2264 000:064 JLINK_SetWarnOutHandler(...) (0000ms, 0064ms total)
+T2264 000:064 JLINK_OpenEx(...)
+Firmware: J-Link ARM V8 compiled Nov 14 2012 22:34:52
+Hardware: V8.00
+S/N: 17935099
+Feature(s): RDI,FlashDL,FlashBP,JFlash  returns O.K. (0038ms, 0102ms total)
+T2264 000:102 JLINK_SetErrorOutHandler(...) (0000ms, 0102ms total)
+T2264 000:102 JLINK_ExecCommand("Device = STM32F103VE", ...)
+                JLINK_ExecCommand("map ram 0x20000000 - 0x2000FFFF", ...)  returns 0x00 (0000ms, 0000ms total)
+                JLINK_AddMirrorAreaEx(Addr = 0x00000000, Size = 0x00000000) (0000ms, 0000ms total)
+              Device "STM32F103VE" selected (512 KB flash, 64 KB RAM).  returns 0x00 (0025ms, 0127ms total)
+T2264 000:127 JLINK_ExecCommand("ProjectFile = "C:\Users\yun\Desktop\DMA乒乓结构+IIR+SG+蓝牙+内存管理(1)\USER\JLinkSettings.ini"", ...)  returns 0x00 (0000ms, 0127ms total)
+T2264 000:135 JLINK_ExecCommand("DisableConnectionTimeout", ...)  returns 0x00 (0000ms, 0127ms total)
+T2264 000:135 JLINK_TIF_Select(JLINKARM_TIF_JTAG)  returns 0x00 (0000ms, 0127ms total)
+T2264 000:135 JLINK_SetSpeed(2000) (0000ms, 0127ms total)
+T2264 000:135 JLINK_GetHardwareVersion()  returns 0x13880 (0000ms, 0127ms total)
+T2264 000:135 JLINK_GetDLLVersion()  returns 45801 (0000ms, 0127ms total)
+T2264 000:135 JLINK_GetFirmwareString(...) (0000ms, 0127ms total)
+T2264 000:151 JLINK_GetDLLVersion()  returns 45801 (0000ms, 0127ms total)
+T2264 000:151 JLINK_GetCompileDateTime() (0000ms, 0127ms total)
+T2264 000:157 JLINK_GetFirmwareString(...) (0000ms, 0127ms total)
+T2264 000:163 JLINK_GetHardwareVersion()  returns 0x13880 (0000ms, 0127ms total)
+T2264 000:186 JLINK_GetIdData(...)
+  ***** Error: Supply voltage too low (1 Volt is required, Measured: 0.0 Volt).
+Please check target power.STM32F1xxx: Can not attach to CPU. Trying connect under reset.RESET (pin 15) high, but should be low. Please check target hardware. (0349ms, 0476ms total)
+T2264 002:475 JLINK_Close() (0006ms, 0482ms total)
+T2264 002:482 JLINK_Close() (0000ms, 0483ms total)
+T2264 002:482 JLINK_Close() (0000ms, 0483ms total)

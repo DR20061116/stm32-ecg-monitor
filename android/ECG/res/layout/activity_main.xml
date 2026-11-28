@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/begincolor"
+    android:orientation="horizontal" >
+
+    <LinearLayout
+        android:id="@+id/LinearLayoutMain"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/begincolor"
+        android:orientation="vertical" >
+
+        <TextView
+            android:id="@+id/stateid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="30dp"
+            android:text="@string/State"
+            android:textColor="@drawable/blackcolor"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/connectSitId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="30dp"
+            android:text="@string/connectSit"
+            android:textColor="@drawable/blackcolor"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/connectIP1Id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="30dp"
+            android:text="@string/connectip1"
+            android:textColor="@drawable/blackcolor"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/HeartRate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/HeartRate"
+            android:textColor="@drawable/blackcolor"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <SurfaceView
+        android:id="@+id/SurfaceViewId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

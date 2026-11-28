@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <item
+        android:id="@+id/menu_clientInf"
+        android:icon="@drawable/client"
+        android:showAsAction="always|withText"
+        android:title="用户信息"/>
+    <item
+        android:id="@+id/menu_connectBT"
+        android:icon="@drawable/connect"
+        android:showAsAction="always|withText"
+        android:title="连接蓝牙"/>
+    <item
+        android:id="@+id/menu_connectIP"
+        android:icon="@drawable/connectip"
+        android:showAsAction="always|withText"
+        android:title="连接PC"/>
+    <item
+        android:id="@+id/menu_help"
+        android:icon="@drawable/help"
+        android:showAsAction="always|withText"
+        android:title="帮助"/>
+    <item
+        android:id="@+id/menu_extra"
+        android:icon="@drawable/menu"
+        android:showAsAction="always"/>
+
+</menu>

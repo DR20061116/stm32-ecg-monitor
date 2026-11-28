@@ -1,0 +1,51 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity" >
+    
+    <TextView 
+        android:id="@+id/IPContent"
+        android:layout_width="100dp"
+		android:layout_height="50dp"
+		android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal"
+        android:layout_marginRight="10dp"
+        android:text="IP :"
+        android:textSize="20sp"/>
+
+    
+    <EditText 
+        android:id="@+id/IPtext"
+        android:layout_width="200dp"
+		android:layout_height="50dp"
+        android:layout_marginBottom="20dp"
+        android:layout_toRightOf="@id/IPContent"
+        android:gravity="center_horizontal"
+        android:text="172.18.43.8"/>
+    
+    <TextView 
+        android:id="@+id/PortContent"
+        android:layout_width="100dp"
+        android:layout_below="@id/IPContent"
+		android:layout_height="50dp"
+		android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal"
+        android:layout_marginRight="10dp"
+        android:text="Port :"
+        android:textSize="20sp"/>
+    
+    <EditText 
+        android:id="@+id/Porttext"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal"
+        android:layout_toRightOf="@id/PortContent"
+        android:layout_below="@id/IPtext"
+        android:text="2014"/>
+    
+
+    
+</RelativeLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="250dp"
+    android:layout_height="fill_parent"
+    android:background="@drawable/contactcolor"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/gooddescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/name"
+            android:textSize="20sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="@string/phonenumber"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <EditText
+            android:id="@+id/name01"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/phone01"
+            android:layout_width="150sp"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <EditText
+            android:id="@+id/name02"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/phone02"
+            android:layout_width="150sp"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/saveButton011"
+            android:layout_width="125sp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:text="@string/save"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/addButton"
+            android:layout_width="125sp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:text="@string/add"
+            android:textSize="17sp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ECG</string>
+    <string name="action_settings">Settings</string>
+    <string name="location_information">位置信息</string>
+    <string name="longitude">经度:</string>
+    <string name="latitude">纬度:</string>
+    <string name="exit">退出</string>
+    <string name="about">关于</string>
+    <string name="writer">此软件可以通过蓝牙连接单片机,也可通过网络传输数据到PC上</string>
+    <string name="State">心脏状态：正常</string>
+    <string name="start">开始</string>
+    <string name="List">已配对设备</string>
+    <string name="scanother">扫描其它的蓝牙设备</string>
+    <string name="connect">连接蓝牙</string>
+    <string name="connectSit">蓝牙未连接</string>
+    <string name="connectIP">连接IP</string>
+    <string name="set">设置</string>
+    <string name="HeartRate">心率为：</string>
+    <string name="IP">IP和端口设置</string>
+    <string name="setIPAndPort">IP和端口</string>
+    <string name="peoplecontact">提醒人设置</string>
+    <string name="save">保存</string>
+    <string name="phonenumber">号码</string>
+    <string name="add">添加</string>
+    <string name="duankai">断开所有连接</string>
+    <string name="closeButton">关闭蓝牙</string>
+    <string name="closeIP">关闭IP</string>
+    <string name="path">保存路径</string>
+    <string name="filename">文件名</string>
+    <string name="address">位置信息</string>
+    <string name="RenewMap">更新一次位置</string>
+    <string name="closeBT">关闭蓝牙</string>
+    <string name="connectip1">未连接PC</string>
+    <string name="clientinf">用户信息</string>
+    <string name="name">姓名</string>
+    <string name="sex">性别</string>
+    <string name="age">年龄</string>
+
+    <drawable name="bkgcolor">#ffffff</drawable>
+    <drawable name="begincolor">#fffacd</drawable>
+    <drawable name="aboutcolor">#deb887</drawable>
+    <drawable name="contactcolor">#fffaf0</drawable>
+    <drawable name="xuebaicolor">#fffafa</drawable>
+    <drawable name="titleBarcolor">#d3d3d3</drawable>
+    <drawable name="blackcolor">#000000</drawable>
+    <drawable name="whitecolor">#fffff0</drawable>
+    <drawable name="connectBTcolor">#f0ffff</drawable>
+    <drawable name="yellowcolor">#ffff00</drawable>
+
+</resources>
